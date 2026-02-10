@@ -1,4 +1,4 @@
 output "vpc_id" {
-  description = "VPC ID"
+  description = "VPC IDE"
   value = module.vpc.vpc_id
 }
